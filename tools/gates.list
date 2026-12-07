@@ -1,0 +1,5 @@
+# File: tools/gates.list | Version: 0.1.0 | Updated: 2026-12-07
+# name<TAB>command, run from the repo root (tools/gates.sh).
+gnat14	GNATMAKE=gnatmake-14 ./run-tests.sh
+gnat12	GNATMAKE=/workspace/gnat123/bin/gnatmake ./run-tests.sh
+check_clean	node tools/check_clean.mjs

@@ -1,0 +1,4 @@
+# File: data/text/en-GB.txt | Version: 0.1.0 | Updated: 2026-12-07
+# Player-facing text lives in data/, not in code. Format: key=value.
+title=Squad Tactics
+tagline=An original squad tactics game in plain Ada.
